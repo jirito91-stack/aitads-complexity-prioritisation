@@ -1,0 +1,76 @@
+short,source_ids,example_name,n_alerts,phases_seen
+A-Acc-Chr1,AMiner,AMiner: New characters in Apache Access referer.,110,['false_positive']
+A-Acc-Chr2,AMiner,AMiner: New characters in Apache Access request.,10366,"['dirb', 'dnsteal', 'false_positive', 'wpscan']"
+A-Acc-Clc,AMiner,AMiner: Unusual occurrence frequencies of Apache Access request methods.,162,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'reverse_shell', 'service_scans', 'webshell', 'wpscan']"
+A-Acc-Ent1,AMiner,AMiner: High entropy in Apache Access referer.,16,['false_positive']
+A-Acc-Ent2,AMiner,AMiner: High entropy in Apache Access request.,78,"['cracking', 'false_positive', 'reverse_shell', 'webshell']"
+A-Acc-Ent3,AMiner,AMiner: High entropy in Apache Access user agent.,16,['false_positive']
+A-Acc-Frq,AMiner,AMiner: Unusual occurrence frequencies of Apache Access logs.,25,"['cracking', 'dirb', 'false_positive', 'reverse_shell']"
+A-Acc-Val1,AMiner,AMiner: New request method in Apache Access log.,27342,"['false_positive', 'wpscan']"
+A-Acc-Val2,AMiner,AMiner: New status code in Apache Access log.,3220,"['dirb', 'false_positive', 'service_scans', 'wpscan']"
+A-All-Evt,AMiner,AMiner: New event type.,7660,"['dirb', 'dnsteal', 'false_positive', 'privilege_escalation', 'service_scans', 'service_stop', 'wpscan']"
+A-Aud-Com1,AMiner,AMiner: New apparmor parameter combination in Audit logs.,16,['false_positive']
+A-Aud-Com2,AMiner,AMiner: New cred_acq parameter combination in Audit logs.,165,"['false_positive', 'privilege_escalation']"
+A-Aud-Com3,AMiner,AMiner: New login parameter combination in Audit logs.,60,"['false_positive', 'privilege_escalation']"
+A-Aud-Com4,AMiner,AMiner: New service_start parameter combination in Audit logs.,390,"['false_positive', 'privilege_escalation', 'service_stop']"
+A-Aud-Com5,AMiner,AMiner: New syscall parameter combination in Audit logs.,9,"['false_positive', 'privilege_escalation']"
+A-Aud-Com6,AMiner,AMiner: New user_acct parameter combination in Audit logs.,869,"['cracking', 'false_positive', 'privilege_escalation']"
+A-Dns-Chr,AMiner,AMiner: New characters in DNS domain.,136,"['false_positive', 'network_scans']"
+A-Dns-Clc1,AMiner,AMiner: Unusual occurrence frequencies of DNS log events.,421,"['dnsteal', 'false_positive']"
+A-Dns-Clc2,AMiner,AMiner: Unusual occurrence frequencies of DNS query IPs.,334,"['cracking', 'dirb', 'dnsteal', 'false_positive']"
+A-Dns-Clc3,AMiner,AMiner: Unusual occurrence frequencies of DNS query records.,126,['false_positive']
+A-Dns-Ent,AMiner,AMiner: High entropy in DNS domain.,1781,"['dnsteal', 'false_positive']"
+A-Dns-Frq,AMiner,AMiner: Unusual occurrence frequencies of query records in DNS logs.,297,"['dnsteal', 'false_positive', 'service_scans']"
+A-Dns-Val1,AMiner,AMiner: New ip address in DNS logs.,1569,"['cracking', 'false_positive']"
+A-Dns-Val2,AMiner,AMiner: New query record in DNS logs.,48,['false_positive']
+A-Mon-Avg,AMiner,AMiner: CPU value deviates from average in monitoring logs.,176,"['cracking', 'dirb', 'dnsteal', 'false_positive']"
+A-Mon-Rng,AMiner,AMiner: CPU value out of expected range in monitoring logs.,166,"['cracking', 'false_positive']"
+S-Dns-Dom,Suricata,Suricata: Alert - ET INFO Suspicious Domain (*.ga) in TLS SNI,19,['false_positive']
+S-Dns-Loo,Suricata,Suricata: Alert - ET DNS DNS Lookup for localhost.DOMAIN.TLD,4,['false_positive']
+S-Dns-Qry1,Suricata,Suricata: Alert - ET DNS Query for .to TLD,139,['false_positive']
+S-Dns-Qry2,Suricata,Suricata: Alert - ET INFO DNS Query for Suspicious .ga Domain,20,['false_positive']
+S-Dns-Qry3,Suricata,Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,91761,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'privilege_escalation', 'reverse_shell', 'service_scans', 'service_stop', 'webshell', 'wpscan']"
+S-Dns-Qry4,Suricata,Suricata: Alert - ET INFO Observed DNS Query to .cloud TLD,464,"['cracking', 'dnsteal', 'false_positive']"
+S-Dns-Uns,Suricata,Suricata: Alert - SURICATA DNS Unsolicited response,3,['false_positive']
+S-Flw-445,Suricata,Suricata: Alert - ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection,2,['false_positive']
+S-Flw-Apt,Suricata,Suricata: Alert - ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,3422,"['cracking', 'dirb', 'false_positive']"
+S-Flw-Cov,Suricata,Suricata: Alert - ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1,95,['false_positive']
+S-Flw-Nmp,Suricata,Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,138,['service_scans']
+S-Htt-Gzp,Suricata,Suricata: Alert - SURICATA HTTP gzip decompression failed,27,['false_positive']
+S-Htt-Mat,Suricata,Suricata: Alert - SURICATA HTTP unable to match response to request,379,"['cracking', 'false_positive', 'service_scans']"
+S-Htt-Res,Suricata,Suricata: Alert - SURICATA HTTP invalid response chunk len,12,"['false_positive', 'service_scans']"
+S-Nat-Trv,Suricata,Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Request),12,['false_positive']
+S-Smt-Rep,Suricata,Suricata: Alert - SURICATA SMTP invalid reply,18,['service_scans']
+S-Smt-Wel,Suricata,Suricata: Alert - SURICATA SMTP no server welcome message,18,['service_scans']
+S-Tls-Crt,Suricata,Suricata: Alert - SURICATA TLS certificate invalid der,4,['false_positive']
+S-Tls-Fai,Suricata,Suricata: Alert - ET INFO TLS Handshake Failure,12,['false_positive']
+S-Tls-Hnd,Suricata,Suricata: Alert - SURICATA TLS invalid handshake message,105016,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'privilege_escalation', 'reverse_shell', 'service_scans', 'webshell', 'wpscan']"
+S-Tls-Rec,Suricata,Suricata: Alert - SURICATA TLS invalid record/traffic,105043,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'privilege_escalation', 'reverse_shell', 'service_scans', 'webshell', 'wpscan']"
+S-Tls-Ssl,Suricata,Suricata: Alert - SURICATA TLS invalid SSLv2 header,18,['service_scans']
+S-Tls-Typ,Suricata,Suricata: Alert - SURICATA TLS invalid record type,9,"['cracking', 'dirb', 'service_scans', 'webshell', 'wpscan']"
+W-Acc-400,Wazuh,Wazuh: Web server 400 error code.,1571313,"['cracking', 'dirb', 'false_positive', 'service_scans', 'wpscan']"
+W-Acc-500,Wazuh,Wazuh: Web server 500 error code (Internal Error).,67,"['dirb', 'false_positive', 'wpscan']"
+W-Acc-Att,Wazuh,Wazuh: Common web attack.,730,['dirb']
+W-Acc-Brt,Wazuh,Wazuh: CMS (WordPress or Joomla) brute force attempt.,3,['wpscan']
+W-Acc-Cms,Wazuh,Wazuh: CMS (WordPress or Joomla) login attempt.,408,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'wpscan']"
+W-Acc-Sus,Wazuh,Wazuh: Suspicious URL access.,1876,"['dirb', 'wpscan']"
+W-All-Evt,Wazuh,Wazuh: IDS event.,295032,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'privilege_escalation', 'reverse_shell', 'service_scans', 'service_stop', 'webshell', 'wpscan']"
+W-All-Ids,Wazuh,Wazuh: First time this IDS alert is generated.,626,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'service_scans', 'webshell', 'wpscan']"
+W-All-Mul1,Wazuh,Wazuh: Multiple IDS alerts for same id.,8501,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'privilege_escalation', 'reverse_shell', 'service_scans', 'webshell', 'wpscan']"
+W-All-Mul2,Wazuh,Wazuh: Multiple IDS events from same source ip.,2564,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'reverse_shell', 'service_scans', 'wpscan']"
+W-All-Mul3,Wazuh,Wazuh: Multiple web server 400 error codes from same source ip.,121794,"['dirb', 'service_scans', 'wpscan']"
+W-Aud-Sel,Wazuh,Wazuh: Auditd: SELinux permission check.,112,['false_positive']
+W-Aut-Pam1,Wazuh,Wazuh: PAM: Login session closed.,229,"['false_positive', 'privilege_escalation']"
+W-Aut-Pam2,Wazuh,Wazuh: PAM: User login failed.,678,"['cracking', 'dnsteal', 'false_positive']"
+W-Aut-Pam3,Wazuh,Wazuh: PAM: Multiple failed logins in a small period of time.,49,['false_positive']
+W-Aut-Ssh1,Wazuh,Wazuh: sshd: authentication success.,46,['false_positive']
+W-Aut-Ssh2,Wazuh,Wazuh: sshd: insecure connection attempt (scan).,44,['service_scans']
+W-Aut-Sud,Wazuh,Wazuh: First time user executed sudo.,35,"['false_positive', 'privilege_escalation']"
+W-Aut-Uid,Wazuh,Wazuh: User successfully changed UID.,8,['privilege_escalation']
+W-Err-Fbd1,Wazuh,Wazuh: Apache: Attempt to access forbidden directory index.,338,"['dirb', 'wpscan']"
+W-Err-Fbd2,Wazuh,Wazuh: Apache: Attempt to access forbidden file or directory.,2353,"['dirb', 'service_scans', 'wpscan']"
+W-Mai-Brt,Wazuh,Wazuh: Dovecot brute force attack (multiple auth failures).,31,['false_positive']
+W-Mai-Inv,Wazuh,Wazuh: Dovecot Invalid User Login Attempt.,1103,"['cracking', 'dnsteal', 'false_positive']"
+W-Sys-Cav,Wazuh,Wazuh: ClamAV database update,8407,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'service_scans']"
+W-Sys-Dov,Wazuh,Wazuh: Dovecot Authentication Success.,276855,"['cracking', 'dirb', 'dnsteal', 'false_positive', 'network_scans', 'privilege_escalation', 'reverse_shell', 'service_scans', 'webshell', 'wpscan']"
+W-Sys-Fai,Wazuh,Wazuh: syslog: User authentication failure.,426,"['cracking', 'dnsteal', 'false_positive']"

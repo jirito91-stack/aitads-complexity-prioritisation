@@ -1,0 +1,76 @@
+short,source_ids,tier,reason,example_name,n_alerts
+W-Acc-Att,Wazuh,High,Common web attack signature: active exploitation attempt,Wazuh: Common web attack.,730
+W-Acc-Brt,Wazuh,High,CMS brute force attempt: active credential attack,Wazuh: CMS (WordPress or Joomla) brute force attempt.,3
+W-All-Mul1,Wazuh,High,Repeated IDS alerts aggregated by Wazuh: escalated by the tool itself,Wazuh: Multiple IDS alerts for same id.,8501
+W-All-Mul2,Wazuh,High,Repeated IDS events from one source IP aggregated by Wazuh: escalated by the tool itself,Wazuh: Multiple IDS events from same source ip.,2564
+W-All-Mul3,Wazuh,High,Repeated web 400 errors from one source IP: aggregated scanning or brute-force pattern,Wazuh: Multiple web server 400 error codes from same source ip.,121794
+W-Aut-Pam3,Wazuh,High,Multiple failed logins in a short period: likely brute force,Wazuh: PAM: Multiple failed logins in a small period of time.,49
+W-Aut-Sud,Wazuh,High,sudo / root use: privilege change,Wazuh: First time user executed sudo.,35
+W-Aut-Uid,Wazuh,High,Successful UID change: privilege change,Wazuh: User successfully changed UID.,8
+W-Mai-Brt,Wazuh,High,Mail server brute force (multiple authentication failures): active credential attack,Wazuh: Dovecot brute force attack (multiple auth failures).,31
+A-Acc-Chr1,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New characters in Apache Access referer.,110
+A-Acc-Chr2,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New characters in Apache Access request.,10366
+A-Acc-Clc,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: Unusual occurrence frequencies of Apache Access request methods.,162
+A-Acc-Ent1,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: High entropy in Apache Access referer.,16
+A-Acc-Ent2,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: High entropy in Apache Access request.,78
+A-Acc-Ent3,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: High entropy in Apache Access user agent.,16
+A-Acc-Frq,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: Unusual occurrence frequencies of Apache Access logs.,25
+A-Acc-Val1,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New request method in Apache Access log.,27342
+A-Acc-Val2,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New status code in Apache Access log.,3220
+A-All-Evt,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New event type.,7660
+A-Aud-Com1,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New apparmor parameter combination in Audit logs.,16
+A-Aud-Com2,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New cred_acq parameter combination in Audit logs.,165
+A-Aud-Com3,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New login parameter combination in Audit logs.,60
+A-Aud-Com4,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New service_start parameter combination in Audit logs.,390
+A-Aud-Com5,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New syscall parameter combination in Audit logs.,9
+A-Aud-Com6,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New user_acct parameter combination in Audit logs.,869
+A-Dns-Chr,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New characters in DNS domain.,136
+A-Dns-Clc1,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: Unusual occurrence frequencies of DNS log events.,421
+A-Dns-Clc2,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: Unusual occurrence frequencies of DNS query IPs.,334
+A-Dns-Clc3,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: Unusual occurrence frequencies of DNS query records.,126
+A-Dns-Ent,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: High entropy in DNS domain.,1781
+A-Dns-Frq,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: Unusual occurrence frequencies of query records in DNS logs.,297
+A-Dns-Val1,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New ip address in DNS logs.,1569
+A-Dns-Val2,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: New query record in DNS logs.,48
+A-Mon-Avg,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: CPU value deviates from average in monitoring logs.,176
+A-Mon-Rng,AMiner,Medium,"AMiner anomaly (new value, unusual frequency or high entropy): suspicious but not confirmed malicious",AMiner: CPU value out of expected range in monitoring logs.,166
+S-Flw-445,Suricata,Medium,ET SCAN unusual port 445 traffic: potential scan or infection,Suricata: Alert - ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection,2
+S-Flw-Nmp,Suricata,Medium,ET SCAN Nmap user agent: reconnaissance,Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,138
+W-Acc-400,Wazuh,Medium,"Single web 400 error: possible probing, often benign on its own",Wazuh: Web server 400 error code.,1571313
+W-Acc-500,Wazuh,Medium,Web 500 error: possible malformed or malicious request,Wazuh: Web server 500 error code (Internal Error).,67
+W-Acc-Cms,Wazuh,Medium,CMS login attempt: could precede brute force,Wazuh: CMS (WordPress or Joomla) login attempt.,408
+W-Acc-Sus,Wazuh,Medium,Suspicious URL access: probing for vulnerable paths,Wazuh: Suspicious URL access.,1876
+W-All-Ids,Wazuh,Medium,First occurrence of an IDS alert type: new and unreviewed activity,Wazuh: First time this IDS alert is generated.,626
+W-Aut-Pam2,Wazuh,Medium,"Single failed login: suspicious, often user error",Wazuh: PAM: User login failed.,678
+W-Aut-Ssh2,Wazuh,Medium,SSH insecure connection attempt (scan): reconnaissance,Wazuh: sshd: insecure connection attempt (scan).,44
+W-Err-Fbd1,Wazuh,Medium,Access to forbidden directory index: probing,Wazuh: Apache: Attempt to access forbidden directory index.,338
+W-Err-Fbd2,Wazuh,Medium,Access to forbidden file or directory: probing,Wazuh: Apache: Attempt to access forbidden file or directory.,2353
+W-Mai-Inv,Wazuh,Medium,"Invalid user mail login attempt: suspicious, often user error",Wazuh: Dovecot Invalid User Login Attempt.,1103
+W-Sys-Fai,Wazuh,Medium,"Authentication failure: suspicious, often user error",Wazuh: syslog: User authentication failure.,426
+S-Dns-Dom,Suricata,Low,ET INFO suspicious TLD in TLS SNI: informational,Suricata: Alert - ET INFO Suspicious Domain (*.ga) in TLS SNI,19
+S-Dns-Loo,Suricata,Low,ET DNS lookup for localhost domain: informational,Suricata: Alert - ET DNS DNS Lookup for localhost.DOMAIN.TLD,4
+S-Dns-Qry1,Suricata,Low,ET DNS query to unusual TLD: informational,Suricata: Alert - ET DNS Query for .to TLD,139
+S-Dns-Qry2,Suricata,Low,ET INFO query to suspicious TLD: informational,Suricata: Alert - ET INFO DNS Query for Suspicious .ga Domain,20
+S-Dns-Qry3,Suricata,Low,ET INFO query to .biz TLD: informational,Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,91761
+S-Dns-Qry4,Suricata,Low,ET INFO query to .cloud TLD: informational,Suricata: Alert - ET INFO Observed DNS Query to .cloud TLD,464
+S-Dns-Uns,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA DNS Unsolicited response,3
+S-Flw-Apt,Suricata,Low,ET POLICY package-management traffic: routine updates,Suricata: Alert - ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,3422
+S-Flw-Cov,Suricata,Low,ET HUNTING COVID-19 themed domain: broad low-confidence hunting rule,Suricata: Alert - ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1,95
+S-Htt-Gzp,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA HTTP gzip decompression failed,27
+S-Htt-Mat,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA HTTP unable to match response to request,379
+S-Htt-Res,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA HTTP invalid response chunk len,12
+S-Nat-Trv,Suricata,Low,ET INFO STUN request: informational,Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Request),12
+S-Smt-Rep,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA SMTP invalid reply,18
+S-Smt-Wel,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA SMTP no server welcome message,18
+S-Tls-Crt,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA TLS certificate invalid der,4
+S-Tls-Fai,Suricata,Low,ET INFO TLS handshake failure: informational,Suricata: Alert - ET INFO TLS Handshake Failure,12
+S-Tls-Hnd,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA TLS invalid handshake message,105016
+S-Tls-Rec,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA TLS invalid record/traffic,105043
+S-Tls-Ssl,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA TLS invalid SSLv2 header,18
+S-Tls-Typ,Suricata,Low,"Suricata protocol decoder anomaly: malformed traffic, usually benign",Suricata: Alert - SURICATA TLS invalid record type,9
+W-All-Evt,Wazuh,Low,"Generic forwarded IDS event: severity is carried by the underlying Suricata alert, tiered separately",Wazuh: IDS event.,295032
+W-Aud-Sel,Wazuh,Low,SELinux permission check: routine audit event,Wazuh: Auditd: SELinux permission check.,112
+W-Aut-Pam1,Wazuh,Low,Login session opened or closed: normal authentication activity,Wazuh: PAM: Login session closed.,229
+W-Aut-Ssh1,Wazuh,Low,Successful SSH authentication: normal activity,Wazuh: sshd: authentication success.,46
+W-Sys-Cav,Wazuh,Low,Antivirus database update: routine system event,Wazuh: ClamAV database update,8407
+W-Sys-Dov,Wazuh,Low,Successful mail authentication: normal activity,Wazuh: Dovecot Authentication Success.,276855
