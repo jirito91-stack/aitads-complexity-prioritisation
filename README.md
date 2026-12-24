@@ -51,7 +51,6 @@ To regenerate them from the raw data:
 
 Intermediate tables are saved in `data/`. Results, figures and routing reports are saved in `results/`.
 
-`stage3_label_windows.py` reproduces the original within-window labelling rule from the Capstone 1 proposal. It is not part of the final pipeline and can be run separately.
 
 ## Expected Results
 
