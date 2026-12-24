@@ -72,6 +72,12 @@ Intermediate tables are saved in `data/`. Results, figures and routing reports a
 - `config/signature_list_for_stage_mapping.csv`: signature codes and descriptions used for stage mapping
 - `config/aitads_prioritisation.txt`: per-phase detection table output by the AIT-ADS `analyze.py` script
 
-## Citation
+## Dataset Licence and Citation
+
+The files in `dataset/alerts_csv.zip` are derived from the AIT Alert Data Set (AIT-ADS) by M. Landauer, F. Skopik and M. Wurzenberger, licensed under the Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/). The original data is available at https://doi.org/10.5281/zenodo.8263181. The alert files were generated from the original JSON files using the authors' analyze.py script with event labelling disabled.
+
+If you use the AIT-ADS, cite the following publications:
 
 M. Landauer, F. Skopik, and M. Wurzenberger, "Introducing a new alert data set for multi-step attack analysis," in Proc. 17th Cyber Secur. Experimentation Test Workshop (CSET), 2024, pp. 41–53, doi: 10.1145/3675741.3675748.
+
+M. Landauer, F. Skopik, M. Frank, W. Hotwagner, M. Wurzenberger, and A. Rauber, "Maintainable log datasets for evaluation of intrusion detection systems," IEEE Trans. Dependable Secure Comput., vol. 20, no. 4, pp. 3466–3482, 2023.
